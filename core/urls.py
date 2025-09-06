@@ -36,5 +36,6 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/v1/librare/', include('apps.librare.urls')),  # слэш на конце
+    path('api/v1/librare/', include('apps.librare.urls')),
+    path('api/v1/users/',include("apps.users.urls"))
 ]
